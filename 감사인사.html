@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>감사합니다!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background-color: #e6ffe6; 
+        }
+        h1 {
+            color: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="greeting_message">설문에 응답해 주셔서 감사합니다!</h1> 
+    <p><a href="survey.html">다시 설문 페이지로 돌아가기</a></p>
+
+    <script>
+        // 1. 현재 페이지의 URL에서 쿼리 문자열(데이터)을 가져옵니다.
+        const params = new URLSearchParams(window.location.search);
+        
+        // 2. 'user_name' 이라는 이름으로 전송된 값(이름)을 추출합니다.
+        const userName = params.get('user_name');
+        
+        // 3. 페이지에서 메시지를 표시할 요소(h1 태그)를 찾습니다.
+        const messageElement = document.getElementById('greeting_message');
+        
+        // 4. 추출한 이름이 있다면 메시지를 개인화합니다.
+        if (userName) {
+            messageElement.innerText = `${userName}님, 설문에 응답해 주셔서 감사합니다!`;
+        }
+        // 이름이 없다면 기본 메시지를 유지합니다.
+        
+    </script>
+
+</body>
+</html>

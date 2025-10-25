@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>설문조사</title>
+</head>
+<h1 style="color: orange;">민준이는 무엇일까요?</h1>
+<body>
+    <hr>
+    <img src="./566405715_1338199637807418_2805965976838091198_n.jpg" width="150" height="200"><br>
+    <table>
+        가끔씩 툭 하고 장애짓하는 옆자리 민준이의 대한 설문조사 입니다.<br>
+            <h3>1.민준이는 장애 인가요?</h3>
+                <input type="radio" name="a" value="1">예 
+                <input type="radio" name="a" value="1">아니요<br>
+                <hr>
+            <h3>1-2.민준이가 장애가 아니라면 그 이유를 알려주세요</h3>
+                <textarea cols="60" rows="5"></textarea><br>
+                <hr>
+            <h3>2.민준이가 장애짓을 하면 어떻게 행동하시나요?(중복선택 가능)</h3>
+                <input type="checkbox" value="2">무시한다.
+                <input type="checkbox" value="2">그러면 안된다 말한다.
+                <input type="checkbox" value="2">때린다.
+                <input type="checkbox" value="2">도와준다.
+                <br><hr>
+            <h3>3.여러분이 겪었던 민준이의 장애짓은 무엇이 있나요?(중복선택 가능)
+            </h3>
+                <input type="checkbox" value="3">트름하기
+                <input type="checkbox" value="3">이유없는 패드립
+                <input type="checkbox" value="3">욕
+                <input type="checkbox" value="3">반말<br>
+                <input type="checkbox" value="3">전여친 언급
+                <input type="checkbox" value="3">기타 :
+                    <input type="text" value="">
+        </table>
+        <hr>
+        <h3>(마지막 설문)민준이의 장애를 단계를 설명한다면? </h3>
+    <div class="rating-container">
+    <label for="clean-rating">1단계 ~ 10단계:</label>
+    <input
+        type="range"
+        id="clean-rating"
+        name="clean-rating"
+        min="1"
+        max="10"
+        step="1"
+        value="5"
+        oninput="this.nextElementSibling.value = this.value"
+    >
+    <output for="clean-rating">5</output>
+    단계
+</div>
+<hr>
+<form>
+        
+        <label for="name">이름:</label>
+        <input type="text" id="name" name="user_name" required><br><br> 
+        
+        <button type="submit"><a href="file:///C:/Users/sedia/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/%EA%B0%90%EC%82%AC%EC%9D%B8%EC%82%AC.html" target="_blank">
+        제출 완료</a></button>
+</form>
+</body>
+</html>
+
+
+
